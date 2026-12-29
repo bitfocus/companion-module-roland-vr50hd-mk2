@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "roland-vr50hd-mk2",
+	"name": "roland-vr50hd-mk2",
+	"shortname": "VR-50HD MK II",
+	"description": "Controls Roland VR-50HD MK II video switchers",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-roland-vr50hd-mk2.git",
+	"bugs": "https://github.com/bitfocus/companion-module-roland-vr50hd-mk2/issues",
+	"maintainers": [
+		{
+			"name": "Joseph Adams",
+			"email": "josephdadams@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Roland",
+	"products": ["VR-50HD MK II"],
+	"keywords": ["Video switcher", "Audio mixer"]
+}

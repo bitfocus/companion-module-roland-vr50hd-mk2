@@ -1,26 +1,34 @@
 {
 	"name": "roland-vr50hd-mk2",
-	"version": "1.0.2",
-	"api_version": "1.0.0",
-	"keywords": [
-		"Vision Mixer"
-	],
-	"manufacturer": "Roland",
-	"product": "VR-50HD MK II",
-	"shortname": "vr50hd",
-	"description": "",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
+	},
+	"author": "Joseph Adams <josephdadams@gmail.com>",
+	"license": "MIT",
+	"homepage": "https://github.com/bitfocus/companion-module-roland-vr50hd-mk2#readme",
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-roland-vr50hd-mk2/issues"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-roland-vr50hd-mk2.git"
 	},
-	"author": "Joseph Adams <josephdadams@gmail.com>",
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-roland-vr50hd-mk2/issues"
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
 	},
-	"homepage": "https://github.com/bitfocus/companion-module-roland-vr50hd-mk2#readme"
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
